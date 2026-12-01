@@ -13,7 +13,7 @@ flowchart LR
     subgraph SOC-Lab["NAT Network: SOC-Lab (10.10.10.0/24)"]
         K["Kali Linux<br/>Attacker<br/>10.10.10.X"]
         W["Windows<br/>Endpoint + Wazuh Agent<br/>10.10.10.X"]
-        S["Ubuntu Server<br/>Wazuh SIEM<br/>10.10.10.X"]
+        S["Ubuntu Server<br/>Wazuh SIEM<br/>10.10.10.3"]
     end
     K -- attacks --> W
     W -- logs / alerts --> S
@@ -23,7 +23,7 @@ flowchart LR
 
 | Component | Role | OS / Version | Resources |
 |---|---|---|---|
-| Wazuh Server | SIEM, log analysis, alerting | Ubuntu Server 24.04.5 LTS | TODO: CPU / RAM / disk |
+| Wazuh Server | SIEM, log analysis, alerting | Ubuntu Server 24.04.5 LTS | 4 CPU / 8 GB / 50 GB |
 | Windows Endpoint | Victim machine, monitored by Wazuh agent | TODO | TODO |
 | Kali Linux | Attacker machine | TODO | TODO |
 | Host | Runs all VMs in VirtualBox 7.2.22 | Windows 11, 32 GB RAM | — |
