@@ -23,10 +23,10 @@ flowchart LR
 
 | Component | Role | OS / Version | Resources |
 |---|---|---|---|
-| Wazuh Server | SIEM, log analysis, alerting | Ubuntu Server LTS (TODO: version) | TODO: CPU / RAM / disk |
+| Wazuh Server | SIEM, log analysis, alerting | Ubuntu Server 24.04.5 LTS | TODO: CPU / RAM / disk |
 | Windows Endpoint | Victim machine, monitored by Wazuh agent | TODO | TODO |
 | Kali Linux | Attacker machine | TODO | TODO |
-| Host | Runs all VMs in VirtualBox | Windows 11, 32 GB RAM | — |
+| Host | Runs all VMs in VirtualBox 7.2.22 | Windows 11, 32 GB RAM | — |
 
 ---
 
