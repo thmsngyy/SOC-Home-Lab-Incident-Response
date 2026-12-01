@@ -20,5 +20,4 @@ The NAT Network lets the VMs talk to each other and reach the internet, while ke
 
 ## Screenshots
 
-![VirtualBox version](../screenshots/setup/01-virtualbox-about.png)
 ![SOC-Lab network](../screenshots/setup/01-nat-network.png)
