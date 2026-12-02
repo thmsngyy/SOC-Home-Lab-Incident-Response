@@ -21,8 +21,6 @@ Imports the prebuilt Kali VirtualBox image as the attacker machine.
 3. Set RAM, CPUs, and network as above.
 4. Log in and change the default password with `passwd`.
 
-> A first attempt failed at boot with `grub rescue` (`normal.mod not found`). Likely an incomplete extraction; re-downloading, verifying the hash, and re-extracting fixed it.
-
 ## Verification
 
 Kali reaches the Wazuh server:

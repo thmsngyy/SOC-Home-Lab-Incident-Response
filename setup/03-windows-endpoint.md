@@ -11,7 +11,8 @@ Creates the Windows VM, installs the Wazuh agent, and adds Sysmon for detailed l
 | Firmware | EFI, Secure Boot, TPM 2.0 |
 | Network | NAT Network `SOC-Lab` |
 | IP | `10.10.10.4` (DHCP) |
-| Hostname / Account | `WIN-ENDPOINT` / local admin `labadmin` |
+| Hostname / Agent | `DESKTOP-SESC4Q0` / `WIN-ENDPOINT` |
+| Account | local admin `labadmin` |
 
 ## Steps
 
