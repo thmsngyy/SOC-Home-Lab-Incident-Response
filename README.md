@@ -58,7 +58,7 @@ Each incident is documented using the **PICERL** model (Preparation, Identificat
 
 | # | Incident | MITRE ATT&CK | Detected? | Report |
 |---|---|---|---|---|
-| IR-01 | TODO | TODO | TODO | [Link](incidents/IR-01-TODO.md) |
+| IR-01 | RDP brute force and account compromise | T1110.001 | Yes (rule 60204) | [Report](incidents/IR-01-rdp-brute-force.md) |
 
 ---
 
@@ -78,4 +78,4 @@ _None yet._
 
 ## Tools
 
-VirtualBox · Wazuh · Sysmon · Ubuntu Server · Windows · Kali Linux · TODO: add attack and analysis tools as you use them
+VirtualBox · Wazuh · Sysmon · Ubuntu Server · Windows · Kali Linux · Nmap · NetExec
