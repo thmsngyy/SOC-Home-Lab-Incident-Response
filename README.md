@@ -12,7 +12,7 @@ A virtualized Security Operations Center (SOC) lab built to practice detection e
 flowchart LR
     subgraph SOC-Lab["NAT Network: SOC-Lab (10.10.10.0/24)"]
         K["Kali Linux<br/>Attacker<br/>10.10.10.X"]
-        W["Windows<br/>Endpoint + Wazuh Agent<br/>10.10.10.X"]
+        W["Windows<br/>Endpoint + Wazuh Agent<br/>10.10.10.4"]
         S["Ubuntu Server<br/>Wazuh SIEM<br/>10.10.10.3"]
     end
     K -- attacks --> W
@@ -24,7 +24,7 @@ flowchart LR
 | Component | Role | OS / Version | Resources |
 |---|---|---|---|
 | Wazuh Server | SIEM, log analysis, alerting | Ubuntu Server 24.04.5 LTS | 4 CPU / 8 GB / 50 GB |
-| Windows Endpoint | Victim machine, monitored by Wazuh agent | TODO | TODO |
+| Windows Endpoint | Victim machine, monitored by Wazuh agent + Sysmon | Windows 11 Enterprise Eval | 4 CPU / 6 GB / 80 GB |
 | Kali Linux | Attacker machine | TODO | TODO |
 | Host | Runs all VMs in VirtualBox 7.2.22 | Windows 11, 32 GB RAM | — |
 
@@ -78,4 +78,4 @@ _None yet._
 
 ## Tools
 
-VirtualBox · Wazuh · Ubuntu Server · Windows · Kali Linux · TODO: add attack and analysis tools as you use them
+VirtualBox · Wazuh · Sysmon · Ubuntu Server · Windows · Kali Linux · TODO: add attack and analysis tools as you use them
