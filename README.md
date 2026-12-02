@@ -11,7 +11,7 @@ A virtualized Security Operations Center (SOC) lab built to practice detection e
 ```mermaid
 flowchart LR
     subgraph SOC-Lab["NAT Network: SOC-Lab (10.10.10.0/24)"]
-        K["Kali Linux<br/>Attacker<br/>10.10.10.X"]
+        K["Kali Linux<br/>Attacker<br/>10.10.10.5"]
         W["Windows<br/>Endpoint + Wazuh Agent<br/>10.10.10.4"]
         S["Ubuntu Server<br/>Wazuh SIEM<br/>10.10.10.3"]
     end
@@ -25,7 +25,7 @@ flowchart LR
 |---|---|---|---|
 | Wazuh Server | SIEM, log analysis, alerting | Ubuntu Server 24.04.5 LTS | 4 CPU / 8 GB / 50 GB |
 | Windows Endpoint | Victim machine, monitored by Wazuh agent + Sysmon | Windows 11 Enterprise Eval | 4 CPU / 6 GB / 80 GB |
-| Kali Linux | Attacker machine | TODO | TODO |
+| Kali Linux | Attacker machine | Kali Linux 2026.3 | 2 CPU / 4 GB |
 | Host | Runs all VMs in VirtualBox 7.2.22 | Windows 11, 32 GB RAM | — |
 
 ---
